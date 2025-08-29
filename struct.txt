@@ -1,0 +1,21 @@
+criando um sistema de reconhecimento facial do zero/
+│── dataset/  
+│   ├── images/
+│   │   ├── train/
+│   │   └── val/
+│   │ 
+│   └── labels/
+│       ├── train/
+│       └── val/
+│    
+│── src/
+│   ├── data_loader.py
+│   ├── train.py
+│   ├── model.py
+│   └── predict.py
+│
+│── runs/           #criada automaticamente após o treinamento
+│
+│── requirements.txt
+│── README.md
+└── main.py
